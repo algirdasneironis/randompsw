@@ -1,2 +1,2 @@
 # randompsw
-random password generator 
+random password generator using js css html
